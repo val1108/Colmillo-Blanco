@@ -1,0 +1,20 @@
+{
+  "short_name": "Colmillo App",
+  "name": "Create React App Sample",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "../src/Img/ColmilloImg.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "../src/Img/ColmilloImg.png",
+      "sizes": "72x72",
+      "type": "image/png"
+    }
+  ]
+}

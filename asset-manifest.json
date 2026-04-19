@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/Colmillo-Blanco/static/css/main.f6f82a9f.css",
+    "main.js": "/Colmillo-Blanco/static/js/main.de1b657f.js",
+    "static/js/787.ca8ccdda.chunk.js": "/Colmillo-Blanco/static/js/787.ca8ccdda.chunk.js",
+    "static/media/groomer.svg": "/Colmillo-Blanco/static/media/groomer.95b33090d7c443462522620631ad371c.svg",
+    "static/media/perroInicio.svg": "/Colmillo-Blanco/static/media/perroInicio.a5ef75045e62d20e03f17d4a54a8c446.svg",
+    "static/media/LogoColmillo.svg": "/Colmillo-Blanco/static/media/LogoColmillo.0a3dc08cb76b472f064cc6a738488c4a.svg",
+    "static/media/logDireccion.svg": "/Colmillo-Blanco/static/media/logDireccion.5a768ee866a95f4107ff965fb7db6c19.svg",
+    "static/media/accesorios.svg": "/Colmillo-Blanco/static/media/accesorios.a7c19ec9218c71268c52aab2b200f4ec.svg",
+    "static/media/ropa.svg": "/Colmillo-Blanco/static/media/ropa.d5ad5c01a31c96b487465790130d0368.svg",
+    "static/media/perroCombo.svg": "/Colmillo-Blanco/static/media/perroCombo.62afa95b4f9c1050ba27a8caa9bfcc6f.svg",
+    "static/media/buttonHuella.png": "/Colmillo-Blanco/static/media/buttonHuella.35cfa767e22421d80d23.png",
+    "static/media/logWhatsapp.svg": "/Colmillo-Blanco/static/media/logWhatsapp.7871d5b853751381fc16e9b6cdc43428.svg",
+    "static/media/logInstagram.svg": "/Colmillo-Blanco/static/media/logInstagram.29357f3e68a83fe9849c73aff669bc7c.svg",
+    "static/media/perfumes.svg": "/Colmillo-Blanco/static/media/perfumes.7b3c8da47491eebd19bfa83932ca6e02.svg",
+    "static/media/corteUñas.svg": "/Colmillo-Blanco/static/media/corteUñas.3463cd993a24a57d34498bb5dc0aa7cb.svg",
+    "static/media/spa.svg": "/Colmillo-Blanco/static/media/spa.5fca0587d4896e7c8c1ece5d66e235b3.svg",
+    "static/media/aseo.svg": "/Colmillo-Blanco/static/media/aseo.8401798a98b4e3c72f8db256c16719f1.svg",
+    "static/media/oidos.svg": "/Colmillo-Blanco/static/media/oidos.25e39e0c125dd8d8b818d55da97abd75.svg",
+    "index.html": "/Colmillo-Blanco/index.html",
+    "static/media/flechaMenu.svg": "/Colmillo-Blanco/static/media/flechaMenu.4efa2d651e8e86870d55056c444665de.svg",
+    "static/media/vectorOla.svg": "/Colmillo-Blanco/static/media/vectorOla.45ea736071e136f789cdd2ef4f91f2ad.svg",
+    "static/media/polygonSeccion.svg": "/Colmillo-Blanco/static/media/polygonSeccion.0b98718b9963a70157482161a28cac4a.svg",
+    "main.f6f82a9f.css.map": "/Colmillo-Blanco/static/css/main.f6f82a9f.css.map",
+    "main.de1b657f.js.map": "/Colmillo-Blanco/static/js/main.de1b657f.js.map",
+    "787.ca8ccdda.chunk.js.map": "/Colmillo-Blanco/static/js/787.ca8ccdda.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f6f82a9f.css",
+    "static/js/main.de1b657f.js"
+  ]
+}
